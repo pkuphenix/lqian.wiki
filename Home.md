@@ -3,3 +3,4 @@
 * [[Investment|category-invest]]
 * [[Math|category-math]]
 * [[AI & ML|category-aiml]]
+* [[Psychology|category-psy]]
