@@ -1,1 +1,5 @@
-Welcome to the lqian wiki!
+* [[meta]]
+* [[CS & IT|category-csit]]
+* [[Investment|category-invest]]
+* [[Math|category-math]]
+* [[AI & ML|category-aiml]]
