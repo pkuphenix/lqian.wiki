@@ -1,2 +1,2 @@
-### Materials
-[[Harvard Happiness Course|course-harvardhc]]
+### Topics
+[[Positive Psychology|topic-positive-psychology]]
