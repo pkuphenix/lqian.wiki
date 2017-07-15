@@ -4,3 +4,4 @@
 * [[Math|category-math]]
 * [[AI & ML|category-aiml]]
 * [[Psychology|category-psy]]
+* [[Philosophy|category-phil]]
